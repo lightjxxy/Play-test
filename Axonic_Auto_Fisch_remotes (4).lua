@@ -321,7 +321,7 @@ local function HandleReelAssist()
                 end
             end
 
-            if mode == "Instant" then
+            if mode == "Instant" or selected == "Closet Fast" then
                 task.spawn(finish)
             else
                 task.delay(0.30, finish)
